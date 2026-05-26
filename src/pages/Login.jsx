@@ -43,7 +43,6 @@ export const Login = () => {
   return (
     <div className='mainCon'>
 
-
     <div class="container">
     <div class="heading">Sign In</div>
     <form action="" class="form">
@@ -55,6 +54,7 @@ export const Login = () => {
         value={email}
         onChange={(e)=> setEmail(e.target.value)}
         />
+
 
       <input class="input" 
         type="password" 
@@ -81,6 +81,7 @@ export const Login = () => {
   </div>
 
   </div>
+  
 
   )
 }
